@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+uploads/
+extracted/
+sanitized/
+venv/
+.venv/
+.vscode/
+.idea/
+*.log
+output.txt
